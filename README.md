@@ -21,7 +21,10 @@ PC app ──► Wi-Fi ──► phone:1080 ──► mobile data ──► Inte
 
 ## Install
 
-Android 8.0+. Build with Android SDK and JDK 17+:
+Android 8.0+. **[Download the APK](https://github.com/MariusTu/MobileProxy/releases/latest)**, open
+it on the phone and allow installing from your browser when asked.
+
+Or build it yourself with Android SDK and JDK 17+:
 
 ```powershell
 .\gradlew.bat assembleRelease
